@@ -1,0 +1,12 @@
+# Testing rotation memory through erasures
+
+Can a receiver tell whether the same unknown polarization rotation persists when a random subset of the output qubits disappears?
+One probe in the full spin-zero sector detects fresh rotations at the best exponential rate and polynomial order, even against protocols that adapt to every loss flag. The receiver never rejects a fixed common rotation.
+The two hypotheses are a single fixed SU(2) qubit rotation and independent fresh Haar rotations. A flag announces each independent erasure after the call. The tester has arbitrary noiseless private memory and no access to the lost outputs. The result assumes perfect acceptance for every common rotation.
+
+Start with README.md. For assumptions and results see science/README.md.
+- science/survivors.md — the exact test when survivor positions are known
+- science/loss.md — the cost of learning the flags after transmission
+- learning/README.md — concept map and dependencies. Use learning/bridge.md for the source and example.
+- references/README.md and references/works.json — related results and limits.
+- verification/README.md and verification/check.py — finite checks. Use the proofs for asymptotic claims.
