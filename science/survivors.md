@@ -8,7 +8,7 @@ There are n calls in ordinary time order. At each call the tester supplies one q
 
 Accept means report consistency with a common rotation. Require acceptance with probability one for every common U. Let Bₙ(p) be the least acceptance probability under fresh rotations, averaging the latter and all flags. The [main result](loss.md) determines its order. First allow the complete erasure pattern to be known before use. For fixed k surviving calls, the optimal false acceptance is
 
-> `bₖ = (ceil(k/2)+1) / [2^k binomial(k,floor(k/2))].`
+> bₖ = (ceil(k/2)+1) / \[2\^k binomial(k,floor(k/2))\].
 
 In particular b₀ and b₁ are one. A single survivor carries no evidence against the entire family of common rotations. Erased calls are trace maps for either hypothesis, even on inputs entangled with memory. Their rotations drop out by invariance of partial trace. With the pattern fixed, their known operations can be absorbed into private processing.
 
@@ -16,7 +16,7 @@ In particular b₀ and b₁ are one. A single survivor carries no evidence again
 
 Use the unnormalized Choi vector of a unitary, formed by applying it to one half of the vector Σₓ |x〉|x〉. Let J(U) be its outer product. A test with feedback still has acceptance probability
 
-> `tr[T (J(U₁) ⊗ ... ⊗ J(Uₖ))]     for one positive operator T.`
+> tr\[T (J(U₁) ⊗ ... ⊗ J(Uₖ))\]     for one positive operator T.
 
 To see positivity directly, purify the initial state and expand the strategy in local Kraus matrices including the square root of the final accept effect. For each internal history and terminal basis amplitude, contraction of the circuit gives a linear functional of the tensor product of the k vectorized unitary matrices. Each matrix occurs exactly once in the amplitude. Square its modulus and sum over the terminal basis and Kraus labels. The sum of the corresponding positive outer products is T. Classical control only changes the known matrices in each term. A continuous outcome gives the same argument with an integral. This uses ordinary channel slots, with no coherent bypass of an unknown unitary.
 
@@ -26,8 +26,8 @@ Under independent Haar rotations the average Choi operator is I/2^k on the 4^k-d
 
 Decompose k qubits into spin-j sectors Vⱼ tensor Mⱼ. The collective action is the spin-j matrix on Vⱼ and identity on Mⱼ. Put dⱼ = 2j+1 and mⱼ = dim Mⱼ. Here j ranges from zero or one half to k/2 in unit steps. Counting basis vectors of fixed magnetic weight and subtracting the next weight count gives
 
-> `mⱼ = binomial(k,k/2−j) − binomial(k,k/2−j−1),`  
-> `mⱼ/dⱼ = binomial(k,k/2−j) / (k/2+j+1),`
+> mⱼ = binomial(k,k/2−j) − binomial(k,k/2−j−1),  
+> mⱼ/dⱼ = binomial(k,k/2−j) / (k/2+j+1),
 
 where invalid binomial coefficients vanish. Indeed each spin-j copy contributes one vector for each magnetic weight from −j to j.
 
